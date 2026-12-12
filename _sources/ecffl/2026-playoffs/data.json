@@ -1,0 +1,674 @@
+{
+  "teams": [
+    {
+      "id": "rastas",
+      "name": "Flying Rastas",
+      "division": "South"
+    },
+    {
+      "id": "chubble",
+      "name": "Chubble",
+      "division": "South"
+    },
+    {
+      "id": "dogs",
+      "name": "Crazed Dogs",
+      "division": "South"
+    },
+    {
+      "id": "factory",
+      "name": "Fantasy Factory",
+      "division": "South"
+    },
+    {
+      "id": "cmc",
+      "name": "RUN CMC",
+      "division": "Central"
+    },
+    {
+      "id": "smooth",
+      "name": "Smooth Operators",
+      "division": "Central"
+    },
+    {
+      "id": "vagrants",
+      "name": "Filthy Vagrants",
+      "division": "Central"
+    },
+    {
+      "id": "booze",
+      "name": "BOOZEHOUNDS",
+      "division": "Central"
+    },
+    {
+      "id": "goose",
+      "name": "WarGoose",
+      "division": "North"
+    },
+    {
+      "id": "rebels",
+      "name": "East Carolina Rebels",
+      "division": "North"
+    },
+    {
+      "id": "joe",
+      "name": "Commando Joe",
+      "division": "North"
+    },
+    {
+      "id": "bear",
+      "name": "BearDown",
+      "division": "North"
+    }
+  ],
+  "games": [
+    {
+      "week": 1,
+      "a": "factory",
+      "b": "rastas",
+      "sa": 9435,
+      "sb": 8790
+    },
+    {
+      "week": 1,
+      "a": "goose",
+      "b": "joe",
+      "sa": 10290,
+      "sb": 15550
+    },
+    {
+      "week": 1,
+      "a": "booze",
+      "b": "cmc",
+      "sa": 9000,
+      "sb": 7635
+    },
+    {
+      "week": 1,
+      "a": "bear",
+      "b": "rebels",
+      "sa": 10260,
+      "sb": 8955
+    },
+    {
+      "week": 1,
+      "a": "dogs",
+      "b": "chubble",
+      "sa": 12615,
+      "sb": 8395
+    },
+    {
+      "week": 1,
+      "a": "smooth",
+      "b": "vagrants",
+      "sa": 11735,
+      "sb": 7185
+    },
+    {
+      "week": 2,
+      "a": "cmc",
+      "b": "vagrants",
+      "sa": 11160,
+      "sb": 6940
+    },
+    {
+      "week": 2,
+      "a": "rebels",
+      "b": "joe",
+      "sa": 12735,
+      "sb": 7885
+    },
+    {
+      "week": 2,
+      "a": "chubble",
+      "b": "rastas",
+      "sa": 6690,
+      "sb": 8025
+    },
+    {
+      "week": 2,
+      "a": "booze",
+      "b": "smooth",
+      "sa": 5820,
+      "sb": 6470
+    },
+    {
+      "week": 2,
+      "a": "factory",
+      "b": "dogs",
+      "sa": 11710,
+      "sb": 6815
+    },
+    {
+      "week": 2,
+      "a": "goose",
+      "b": "bear",
+      "sa": 10965,
+      "sb": 7700
+    },
+    {
+      "week": 3,
+      "a": "cmc",
+      "b": "smooth",
+      "sa": 11225,
+      "sb": 10505
+    },
+    {
+      "week": 3,
+      "a": "rastas",
+      "b": "dogs",
+      "sa": 9795,
+      "sb": 7130
+    },
+    {
+      "week": 3,
+      "a": "joe",
+      "b": "bear",
+      "sa": 8320,
+      "sb": 6655
+    },
+    {
+      "week": 3,
+      "a": "goose",
+      "b": "rebels",
+      "sa": 13945,
+      "sb": 13760
+    },
+    {
+      "week": 3,
+      "a": "chubble",
+      "b": "factory",
+      "sa": 8730,
+      "sb": 7825
+    },
+    {
+      "week": 3,
+      "a": "vagrants",
+      "b": "booze",
+      "sa": 8740,
+      "sb": 8335
+    },
+    {
+      "week": 4,
+      "a": "goose",
+      "b": "cmc",
+      "sa": 9120,
+      "sb": 9450
+    },
+    {
+      "week": 4,
+      "a": "smooth",
+      "b": "chubble",
+      "sa": 12160,
+      "sb": 10065
+    },
+    {
+      "week": 4,
+      "a": "dogs",
+      "b": "rebels",
+      "sa": 11505,
+      "sb": 12380
+    },
+    {
+      "week": 4,
+      "a": "joe",
+      "b": "vagrants",
+      "sa": 7900,
+      "sb": 6260
+    },
+    {
+      "week": 4,
+      "a": "factory",
+      "b": "bear",
+      "sa": 10560,
+      "sb": 9580
+    },
+    {
+      "week": 4,
+      "a": "booze",
+      "b": "rastas",
+      "sa": 9040,
+      "sb": 14955
+    },
+    {
+      "week": 5,
+      "a": "factory",
+      "b": "booze",
+      "sa": 7130,
+      "sb": 10565
+    },
+    {
+      "week": 5,
+      "a": "vagrants",
+      "b": "rebels",
+      "sa": 18010,
+      "sb": 7570
+    },
+    {
+      "week": 5,
+      "a": "rastas",
+      "b": "smooth",
+      "sa": 6680,
+      "sb": 16420
+    },
+    {
+      "week": 5,
+      "a": "dogs",
+      "b": "bear",
+      "sa": 8830,
+      "sb": 5480
+    },
+    {
+      "week": 5,
+      "a": "chubble",
+      "b": "goose",
+      "sa": 8810,
+      "sb": 11560
+    },
+    {
+      "week": 5,
+      "a": "cmc",
+      "b": "joe",
+      "sa": 11175,
+      "sb": 11590
+    },
+    {
+      "week": 6,
+      "a": "rastas",
+      "b": "cmc",
+      "sa": 9750,
+      "sb": 6820
+    },
+    {
+      "week": 6,
+      "a": "booze",
+      "b": "joe",
+      "sa": 9095,
+      "sb": 10090
+    },
+    {
+      "week": 6,
+      "a": "vagrants",
+      "b": "goose",
+      "sa": 8090,
+      "sb": 9470
+    },
+    {
+      "week": 6,
+      "a": "smooth",
+      "b": "dogs",
+      "sa": 10180,
+      "sb": 7325
+    },
+    {
+      "week": 6,
+      "a": "rebels",
+      "b": "factory",
+      "sa": 11315,
+      "sb": 7990
+    },
+    {
+      "week": 6,
+      "a": "bear",
+      "b": "chubble",
+      "sa": 8015,
+      "sb": 6315
+    },
+    {
+      "week": 7,
+      "a": "cmc",
+      "b": "factory",
+      "sa": 11230,
+      "sb": 9190
+    },
+    {
+      "week": 7,
+      "a": "chubble",
+      "b": "booze",
+      "sa": 10430,
+      "sb": 9780
+    },
+    {
+      "week": 7,
+      "a": "bear",
+      "b": "vagrants",
+      "sa": 8125,
+      "sb": 12445
+    },
+    {
+      "week": 7,
+      "a": "goose",
+      "b": "smooth",
+      "sa": 8590,
+      "sb": 8075
+    },
+    {
+      "week": 7,
+      "a": "joe",
+      "b": "dogs",
+      "sa": 7655,
+      "sb": 9815
+    },
+    {
+      "week": 7,
+      "a": "rebels",
+      "b": "rastas",
+      "sa": 9945,
+      "sb": 10600
+    },
+    {
+      "week": 8,
+      "a": "chubble",
+      "b": "cmc",
+      "sa": 9625,
+      "sb": 11320
+    },
+    {
+      "week": 8,
+      "a": "factory",
+      "b": "vagrants",
+      "sa": 8695,
+      "sb": 10320
+    },
+    {
+      "week": 8,
+      "a": "rebels",
+      "b": "booze",
+      "sa": 12955,
+      "sb": 6245
+    },
+    {
+      "week": 8,
+      "a": "smooth",
+      "b": "joe",
+      "sa": 11185,
+      "sb": 9095
+    },
+    {
+      "week": 8,
+      "a": "dogs",
+      "b": "goose",
+      "sa": 3605,
+      "sb": 12610
+    },
+    {
+      "week": 8,
+      "a": "rastas",
+      "b": "bear",
+      "sa": 9875,
+      "sb": 6875
+    },
+    {
+      "week": 9,
+      "a": "vagrants",
+      "b": "chubble",
+      "sa": 8200,
+      "sb": 8695
+    },
+    {
+      "week": 9,
+      "a": "bear",
+      "b": "smooth",
+      "sa": 8165,
+      "sb": 14050
+    },
+    {
+      "week": 9,
+      "a": "joe",
+      "b": "factory",
+      "sa": 10640,
+      "sb": 9060
+    },
+    {
+      "week": 9,
+      "a": "rebels",
+      "b": "cmc",
+      "sa": 10850,
+      "sb": 8380
+    },
+    {
+      "week": 9,
+      "a": "rastas",
+      "b": "goose",
+      "sa": 12565,
+      "sb": 13315
+    },
+    {
+      "week": 9,
+      "a": "dogs",
+      "b": "booze",
+      "sa": 8300,
+      "sb": 8160
+    },
+    {
+      "week": 10,
+      "a": "bear",
+      "b": "cmc",
+      "sa": 7010,
+      "sb": 15825
+    },
+    {
+      "week": 10,
+      "a": "joe",
+      "b": "rastas",
+      "sa": 9200,
+      "sb": 7745
+    },
+    {
+      "week": 10,
+      "a": "smooth",
+      "b": "factory",
+      "sa": 11385,
+      "sb": 9535
+    },
+    {
+      "week": 10,
+      "a": "vagrants",
+      "b": "dogs",
+      "sa": 4170,
+      "sb": 7385
+    },
+    {
+      "week": 10,
+      "a": "booze",
+      "b": "goose",
+      "sa": 7725,
+      "sb": 14575
+    },
+    {
+      "week": 10,
+      "a": "rebels",
+      "b": "chubble",
+      "sa": 15975,
+      "sb": 9985
+    },
+    {
+      "week": 11,
+      "a": "cmc",
+      "b": "dogs",
+      "sa": 12660,
+      "sb": 10195
+    },
+    {
+      "week": 11,
+      "a": "bear",
+      "b": "booze",
+      "sa": 7810,
+      "sb": 7725
+    },
+    {
+      "week": 11,
+      "a": "vagrants",
+      "b": "rastas",
+      "sa": 8340,
+      "sb": 8870
+    },
+    {
+      "week": 11,
+      "a": "smooth",
+      "b": "rebels",
+      "sa": 5365,
+      "sb": 9585
+    },
+    {
+      "week": 11,
+      "a": "chubble",
+      "b": "joe",
+      "sa": 10910,
+      "sb": 8420
+    },
+    {
+      "week": 11,
+      "a": "goose",
+      "b": "factory",
+      "sa": 8520,
+      "sb": 8150
+    },
+    {
+      "week": 12,
+      "a": "cmc",
+      "b": "goose",
+      "sa": 11940,
+      "sb": 9800
+    },
+    {
+      "week": 12,
+      "a": "smooth",
+      "b": "chubble",
+      "sa": 9885,
+      "sb": 11120
+    },
+    {
+      "week": 12,
+      "a": "dogs",
+      "b": "rebels",
+      "sa": 9350,
+      "sb": 15135
+    },
+    {
+      "week": 12,
+      "a": "joe",
+      "b": "vagrants",
+      "sa": 11685,
+      "sb": 8385
+    },
+    {
+      "week": 12,
+      "a": "factory",
+      "b": "bear",
+      "sa": 10920,
+      "sb": 5165
+    },
+    {
+      "week": 12,
+      "a": "booze",
+      "b": "rastas",
+      "sa": 5850,
+      "sb": 7390
+    },
+    {
+      "week": 13,
+      "a": "factory",
+      "b": "rastas",
+      "sa": 4290,
+      "sb": 9015
+    },
+    {
+      "week": 13,
+      "a": "goose",
+      "b": "joe",
+      "sa": 12265,
+      "sb": 8765
+    },
+    {
+      "week": 13,
+      "a": "booze",
+      "b": "cmc",
+      "sa": 4675,
+      "sb": 7380
+    },
+    {
+      "week": 13,
+      "a": "bear",
+      "b": "rebels",
+      "sa": 8715,
+      "sb": 8885
+    },
+    {
+      "week": 13,
+      "a": "dogs",
+      "b": "chubble",
+      "sa": 9535,
+      "sb": 10925
+    },
+    {
+      "week": 13,
+      "a": "smooth",
+      "b": "vagrants",
+      "sa": 9085,
+      "sb": 12510
+    }
+  ],
+  "remaining": [
+    {
+      "week": 14,
+      "a": "cmc",
+      "b": "vagrants"
+    },
+    {
+      "week": 14,
+      "a": "joe",
+      "b": "rebels"
+    },
+    {
+      "week": 14,
+      "a": "rastas",
+      "b": "chubble"
+    },
+    {
+      "week": 14,
+      "a": "booze",
+      "b": "smooth"
+    },
+    {
+      "week": 14,
+      "a": "factory",
+      "b": "dogs"
+    },
+    {
+      "week": 14,
+      "a": "goose",
+      "b": "bear"
+    },
+    {
+      "week": 15,
+      "a": "cmc",
+      "b": "smooth"
+    },
+    {
+      "week": 15,
+      "a": "rastas",
+      "b": "dogs"
+    },
+    {
+      "week": 15,
+      "a": "joe",
+      "b": "bear"
+    },
+    {
+      "week": 15,
+      "a": "rebels",
+      "b": "goose"
+    },
+    {
+      "week": 15,
+      "a": "chubble",
+      "b": "factory"
+    },
+    {
+      "week": 15,
+      "a": "vagrants",
+      "b": "booze"
+    }
+  ]
+}
