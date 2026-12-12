@@ -16,6 +16,7 @@ if(/__(LOGO|DATA|ENGINE|CARDS|ELIMINATED|STANDINGS)__/.test(html))throw new Erro
 const publicDir=path.resolve(dir,'../../../ecffl/2026-playoffs');
 fs.mkdirSync(publicDir,{recursive:true});
 fs.writeFileSync(path.join(publicDir,'index.html'),html);
+fs.copyFileSync(path.join(dir,'logo.png'),path.join(publicDir,'logo.png'));
 const all=E.enumerate(data),csv=v=>'"'+String(v).replace(/"/g,'""')+'"';
 const header=['Combination','Points branch',...data.remaining.map(g=>`W${g.week}: ${rows[g.a].name} vs ${rows[g.b].name}`),'Seed 1','Seed 2','Seed 3','Wildcard / seed 4','Required final-points inequalities'];
 const lines=[header.map(csv).join(',')];
